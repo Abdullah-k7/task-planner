@@ -1,0 +1,23 @@
+{
+  "projects": [
+    {
+      "title": "d asd",
+      "details": "da ",
+      "completed": true,
+      "id": "jPN3HSY21t0"
+    },
+    {
+      "title": "Abdullah khkhkh",
+      "details": "klas flaksf aslkasdf  lkjsklcknndcvdnvlksdlk; f a ks aklsa a",
+      "completed": false,
+      "id": "wjMpvPA86b0"
+    },
+    {
+      "title": "sa",
+      "details": "sasasasasa",
+      "completed": true,
+      "id": "DTOPRgTOwMY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
